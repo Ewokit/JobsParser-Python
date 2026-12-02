@@ -1,6 +1,0 @@
-2026-11-29 08:00:10 INFO auth_service Session started
-2026-11-29 08:01:05 ERROR billing_service Charge failed
-
-2026-11-29 08:02:30 ERROR auth_service Invalid token
-2026-11-29 08:03:12 WARN billing_service Slow response
-2026-11-29 08:04:40 ERROR billing_service Connection reset
